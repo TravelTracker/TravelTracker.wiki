@@ -8,7 +8,7 @@ Terms specific to travel claim expense management.
 
 - Item  (Expense Item)
 
-  - Singular transaction associated with a parent Claim
+  Singular transaction associated with a parent Claim
 
 - Destination
 
