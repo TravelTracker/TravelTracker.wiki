@@ -1,12 +1,12 @@
 # Welcome to the TravelTracker wiki!
 
-Kirby wrote this!
+######Kirby wrote this!
 
-Elliot wrote _this_!
+###Elliot wrote _this_!
 
-Stuart was here.
+####Stuart was here.
 
-Ryan wrote this!!
+#####Ryan wrote this!!
 
 ## Braedy wrote this.
 
