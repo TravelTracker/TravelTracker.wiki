@@ -56,7 +56,6 @@ On success, new expense claim is created.  Claim information is displayed.
 - US01.01.01
 - US01.02.01
 - US01.06.01
-
 - US03.01.01
 
 ###### Notes
@@ -123,7 +122,6 @@ On success, new existing claim is changed.  Claim information is displayed.
 ###### Related Artifacts
 
 - US01.04.01
-
 - US07.03.01
 - US07.05.01
 
