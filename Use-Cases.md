@@ -33,12 +33,12 @@ On success, new expense claim is created.  Claim information is displayed.
 
 ###### Exceptions
 
-5 Claimant enters earlier finish date than start date.
-  5.1 System displays error.
-  5.2 User returns to step 3
+5 . Claimant enters earlier finish date than start date.
+5 .1 System displays error.
+5 .2 User returns to step 3
 
-8 Claimant cancels claim creation.
-  8.1 System returns to previous activity.
+8 . Claimant cancels claim creation.
+8 .1 System returns to previous activity.
 
 ###### Qualities
 
