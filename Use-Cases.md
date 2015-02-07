@@ -122,10 +122,10 @@ On success, new existing claim is changed.  Claim information is displayed.
 
 ###### Related Artifacts
 
-US01.04.01
+- US01.04.01
 
-US07.03.01
-US07.05.01
+- US07.03.01
+- US07.05.01
 
 ###### Notes
 
