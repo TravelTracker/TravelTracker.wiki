@@ -23,7 +23,7 @@ On success, new expense claim is created.  Claim information is displayed.
 ###### Basic Flow
 
 1. Claimant selects option to create new expense claim.
-2. System displays editable data fields for name (***TODO automatic? uneditable?***), starting date of travel, ending date of travel.
+2. System displays data fields for my name (***TODO automatic? uneditable?***), starting date of travel, ending date of travel.
 3. Claimant selects an editable data field.
 4. System prompts for data input for selected field.
 5. Claimant enters data using prompt.
@@ -36,6 +36,9 @@ On success, new expense claim is created.  Claim information is displayed.
 5 . Claimant enters earlier finish date than start date.  
 5 .1 System displays error.  
 5 .2 User returns to step 3
+
+7 . Claimant chooses another editable data field.
+7 .1 System returns to step 4.
 
 8 . Claimant cancels claim creation.  
 8 .1 System returns to previous activity.
@@ -50,13 +53,21 @@ On success, new expense claim is created.  Claim information is displayed.
 
 ###### Related Artifacts
 
+- US01.01.01
+- US01.02.01
+- US01.06.01
+
+- US03.01.01
+
 ###### Notes
 
 - Date fields default to the current date.
 
 
 
-### UC.CreateExpenseClaim
+
+
+### UC.EditExpenseClaim
 
 ###### Actors
 
@@ -64,11 +75,11 @@ Claimant
 
 ###### Goal
 
-Claimant creates a new expense claim
+Claimant edits an existing expense claim
 
 ###### Trigger
 
-Claimant chooses New Claim option
+Claimant selects an existing claim
 
 ###### Precondition
 
@@ -76,12 +87,12 @@ Claimant is logged in
 
 ###### Postcondition
 
-On success, new expense claim is created.  Claim information is displayed.
+On success, new existing claim is changed.  Claim information is displayed.
 
 ###### Basic Flow
 
-1. Claimant selects option to create new expense claim.
-2. System displays editable data fields for name (***TODO automatic? uneditable?***), starting date of travel, ending date of travel.
+1. Claimant selects existing claim.
+2. System displays data fields for my name (***TODO automatic? uneditable?***), starting date of travel, ending date of travel, list of destinations, status, tags, total currency amounts, expenses, approver comments.
 3. Claimant selects an editable data field.
 4. System prompts for data input for selected field.
 5. Claimant enters data using prompt.
@@ -91,11 +102,15 @@ On success, new expense claim is created.  Claim information is displayed.
 
 ###### Exceptions
 
-- 5 Claimaint enters earlier finish date than start date.
-  5.1 System displays error.
-  5.2 User returns to step 3
-- 8 Claimant cancels claim creation.
-  8.1 System returns to previous activity.
+5 . Claimant enters earlier finish date than start date.  
+5 .1 System displays error.  
+5 .2 Claimant returns to step 3.
+
+7 . Claimant chooses another editable data field.
+7 .1 System returns to step 4.
+
+8 . Claimant cancels claim creation.  
+8 .1 System returns to previous activity.
 
 ###### Qualities
 
@@ -107,9 +122,15 @@ On success, new expense claim is created.  Claim information is displayed.
 
 ###### Related Artifacts
 
+US01.04.01
+
+US07.03.01
+US07.05.01
+
 ###### Notes
 
 - Date fields default to the current date.
+- EditExpenseClaim has a superset of displayed information and editable fields compared to CreateExpenseClaim
 
 
 
