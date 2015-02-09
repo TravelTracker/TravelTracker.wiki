@@ -104,6 +104,9 @@ The kind of goods or services for which an Expense was paid. Sometimes referred 
 * http://umanitoba.ca/admin/financial_services/media/Guest_and_Student_Travel_Form_2014.pdf
 * http://www.freeagent.com/support/kb/expenses/expense-types-and-explanations
 
+### Claim Status
+The state of a Claim which determines how Users can interact with it. See the [[Claim-States-Diagram]] for an explanation of the state transitions.
+
 ---
 
 # Technical Terms
