@@ -105,7 +105,13 @@ The kind of goods or services for which an Expense was paid. Sometimes referred 
 * http://www.freeagent.com/support/kb/expenses/expense-types-and-explanations
 
 ### Claim Status
-The state of a Claim which determines how Users can interact with it. See the [[Claim-States-Diagram]] for an explanation of the state transitions.
+The state of a Claim which determines how Users can interact with it. See the [[Claim States Diagram]] for a diagram of the state transitions.
+
+The different states are:
+* **In Progress**: The Claim has not been submitted yet, and its data and Expenses can only be edited by its Claimant.
+* **Submitted**: When a Claimant Submits a Claim, it becomes Submitted. The Claimant can no longer edit the Claim's data and Expenses (except for its Tags). Any Approver aside from the Claimant him/herself can now view and make an Approval Response to the Claim.
+* **Returned**: When an Approver Returns a Claim, it becomes Returned. This state behaves like the In Progress state, except that the Claim will now include an Approval Response.
+* **Approved**: When an Approver Approves a Claim, it becomes Approved. The Claim's data and Expenses can no longer be changed by anybody (except for its Tags).
 
 ---
 
