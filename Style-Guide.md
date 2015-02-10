@@ -1,0 +1,25 @@
+# Official General Style Guide
+The project members have agreed to abide by the style guide set out in the [Google Java Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
+If you have any questions and can't find an answer please ask or notify other team members so that it can be standardized.
+
+# Extra Style
+Any cases deemed exceptional or that are not defined in the Google Java Style Guide but are relevant are defined here.
+
+## Anonymous, Inner, or Standalone Classes
+Please follow this guide when in doubt about when to use each. (Discussed in issue [#9](https://github.com/CMPUT301W15T07/TravelTracker/issues/9))
+  1. If there is an opportunity for code reuse -> Standalone class
+  2. If there is more than one method to implement -> Nested class
+  3. If readability will be hampered using an Anonymous class -> Nested Class
+  4. If the number of lines in the Anonymous class exceeds 5 lines -> Nested Class
+  5. Use an Anonymous class
+
+## Javadoc Style
+Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](https://github.com/CMPUT301W15T07/TravelTracker/issues/9))
+  1. All Public Methods (except getters/setters)
+    * params
+    * returns
+    * description if method name isn't enough
+  2. Important/Often Used Private Methods
+    * params
+    * returns
+    * description if method name isn't enough
