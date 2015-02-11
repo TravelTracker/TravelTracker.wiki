@@ -59,21 +59,14 @@ A User approves Claims. In this specific app, Approvers create Approval Response
 # App-Specific Terms
 Terms which have a specific meaning within the context of TravelTracker. These terms are mostly used internally to distinguish specific concepts.
 
-### Approval Response
-The combination of an Approver's action and Comment in response to a submitted Claim. The word "approval" is used to indicate that it relates to the Claim's approval Status, and the world "response" is used to indicate that it is a reply on behalf of an Approver.
-
-**Sources**:
-* http://dictionary.reference.com/browse/approval - February 9th, 2015
-* http://dictionary.reference.com/browse/response - February 9th, 2015
-
-### Response Comment
+### Approval Comment
 The message attached to an Approval Response which may include accounting details or a reason for approval/disapproval.
 
 **Sources**:
 * http://dictionary.reference.com/browse/comment - February 9th, 2015
 
 ### Response Action
-The action that designates the state transition for the Claim being acted on. The two possible actions are:
+The action that designates the state transition for the Claim being acted on by an Approver. The two possible actions are:
 * **Return**: Approver indicates that claim should not be accepted and allows the Claimant to edit the claim. The Claim Status changes to Returned.
 * **Accept**: Approver indicates that the claim should be accepted and finalizes the claim. The Claim Status is changed to Accepted.
 
