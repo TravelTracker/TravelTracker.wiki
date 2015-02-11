@@ -49,7 +49,7 @@ A User who creates and edits Claims.
 * http://dictionary.reference.com/browse/claimant - February 9th, 2015
 
 ### Approver
-A User approves Claims. In this specific app, Approvers create Approval Responses (see the App-Specific Terms section).
+A User approves Claims. In this specific app, Approvers take Response Actions and leave Approver Comments on Claims (see the App-Specific Terms section).
 
 **Sources**:
 * http://dictionary.reference.com/browse/approver - February 9th, 2015
@@ -59,8 +59,8 @@ A User approves Claims. In this specific app, Approvers create Approval Response
 # App-Specific Terms
 Terms which have a specific meaning within the context of TravelTracker. These terms are mostly used internally to distinguish specific concepts.
 
-### Approval Comment
-The message attached to an Approval Response which may include accounting details or a reason for approval/disapproval.
+### Approver Comment
+The message attached to a Claim by an Approver which may include accounting details or a reason for approval/disapproval.
 
 **Sources**:
 * http://dictionary.reference.com/browse/comment - February 9th, 2015
@@ -102,8 +102,8 @@ The state of a Claim which determines how Users can interact with it. See the [[
 
 The different states are:
 * **In Progress**: The Claim has not been submitted yet, and its data and Expenses can only be edited by its Claimant.
-* **Submitted**: When a Claimant Submits a Claim, it becomes Submitted. The Claimant can no longer edit the Claim's data and Expenses (except for its Tags). Any Approver aside from the Claimant him/herself can now view and make an Approval Response to the Claim.
-* **Returned**: When an Approver Returns a Claim, it becomes Returned. This state behaves like the In Progress state, except that the Claim will now include an Approval Response.
+* **Submitted**: When a Claimant Submits a Claim, it becomes Submitted. The Claimant can no longer edit the Claim's data and Expenses (except for its Tags). Any Approver aside from the Claimant him/herself can now view and act on the Claim.
+* **Returned**: When an Approver Returns a Claim, it becomes Returned. This state behaves like the In Progress state, except that the Claim may now include Approver Comments.
 * **Approved**: When an Approver Approves a Claim, it becomes Approved. The Claim's data and Expenses can no longer be changed by anybody (except for its Tags).
 
 ---
