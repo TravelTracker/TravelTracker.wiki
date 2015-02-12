@@ -23,7 +23,7 @@ On success, new expense claim is created.  Claim information is displayed.
 ###### Basic Flow
 
 1. Claimant selects option to create new expense claim.
-2. System displays data fields for my name (***TODO automatic? uneditable?***), starting date of travel, ending date of travel.
+2. System displays data fields for claimant name, starting date of travel, ending date of travel.
 3. Claimant selects an editable data field.
 4. System prompts for data input for selected field.
 5. Claimant enters data using prompt.
@@ -91,7 +91,7 @@ On success, new existing claim is changed.  Claim information is displayed.
 ###### Basic Flow
 
 1. Claimant selects existing claim.
-2. System displays data fields for my name (***TODO automatic? uneditable?***), starting date of travel, ending date of travel, list of destinations, status, tags, total currency amounts, expenses, approver comments.
+2. System displays data fields for claimant name, starting date of travel, ending date of travel, list of destinations, status, tags, total currency amounts, expenses, approver comments.
 3. Claimant selects an editable data field.
 4. System prompts for data input for selected field.
 5. Claimant enters data using prompt.
@@ -132,3 +132,50 @@ On success, new existing claim is changed.  Claim information is displayed.
 
 
 
+
+
+### UC.ListExpenseClaims
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant views list of all claims belonging to that client
+
+###### Trigger
+
+Claimant logs in.
+
+###### Precondition
+
+Claimant is logged in
+
+###### Postcondition
+
+Claim list is displayed.
+
+###### Basic Flow
+
+1. Claimant logs in.
+2. System displays list of claim items from most recent to oldest, each displaying starting date of travel, list of destinations, status, tags, total currency amounts.
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+Only claims belonging to the Claimant shall be displayed.
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US02.01.01
+- US02.02.01
+
+###### Notes
