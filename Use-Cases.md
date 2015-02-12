@@ -331,8 +331,8 @@ A new expense item has been created and associated with the respective claim
 
 ###### Exceptions
 
-2.1. Claimaint enters a date that is not within the Claim bounds
-2.2. System propmpts user to select a date within the appropriate range
+2 .1 Claimaint enters a date that is not within the Claim bounds
+2 .2 System propmpts user to select a date within the appropriate range
 
 ###### Qualities
 
