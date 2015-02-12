@@ -233,3 +233,63 @@ Only claims belonging to the Claimant shall be displayed.
 - US02.02.01
 
 ###### Notes
+
+
+
+
+
+### UC.ViewExpenseClaims
+
+###### Actors
+
+Claimiant
+
+###### Goal
+
+Claimaint views the summary of a single claim
+
+###### Trigger
+
+Claimaint clicks on a claim from the claims list
+
+###### Precondition
+
+Claimant is logged in
+
+###### Postcondition
+
+Claim summary is displayed
+
+###### Basic Flow
+
+1. User Enters claim summary activity
+2. System displays all information pertaining to that claim:
+	* Name
+	* Start & End Data
+	* Claim Status
+	* Destinations
+	* Tags
+	* Totals
+	* Approver Comments
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.ListExpenseClaims
+
+###### Extends
+
+###### Related Artifacts
+
+- US01.03.01
+- US07.01.01
+- US07.03.01
+- US07.04.01
+- US07.05.01
+
+###### Notes
