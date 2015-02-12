@@ -134,6 +134,60 @@ On success, new existing claim is changed.  Claim information is displayed.
 
 
 
+### UC.DeleteExpenseClaim
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant deletes a Claim.
+
+###### Trigger
+
+Claimant long-presses on a listed Claim.  
+Or, Claimant selects Delete Claim from Claim Info activity menu.
+
+###### Precondition
+
+Claimant is logged in.
+
+###### Postcondition
+
+Claim is removed from system.
+
+###### Basic Flow
+
+1. System prompts user for delete confirmation.
+2. User confirms deletion.
+3. System removes Claim.
+4. System displays (updated) list of Claims.
+
+###### Exceptions
+
+
+2 . Claimant cancels confirmation.  
+2 .1 System closes confirmation dialogue
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US01.05.01
+
+###### Notes
+
+
+
+
+
 ### UC.ListExpenseClaims
 
 ###### Actors
@@ -142,7 +196,7 @@ Claimant
 
 ###### Goal
 
-Claimant views list of all claims belonging to that client
+Claimant views list of all claims belonging to that Claimant
 
 ###### Trigger
 
