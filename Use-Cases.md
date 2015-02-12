@@ -184,11 +184,11 @@ Only claims belonging to the Claimant shall be displayed.
 
 
 
-### UC.ViewExpenseClaims
+### UC.ViewExpenseClaim
 
 ###### Actors
 
-Claimiant
+Claimant
 
 ###### Goal
 
@@ -219,6 +219,66 @@ Claim summary is displayed
 	* Approver Comments
 
 ###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.ListExpenseClaims
+
+###### Extends
+
+###### Related Artifacts
+
+- US01.03.01
+- US07.01.01
+- US07.03.01
+- US07.04.01
+- US07.05.01
+
+###### Notes
+
+
+
+
+
+### UC.CreateExpenseItem
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimaint creates a new expense item for an existing claim
+
+###### Trigger
+
+Claimant selects add item from expense item list activity
+
+###### Precondition
+
+UC.ListExpenseItems is completed
+
+###### Postcondition
+
+A new expense item has been created and associated with the respective claim
+
+###### Basic Flow
+
+1. Claimant enters expense item editor (for new expense item)
+2. Claimant enters Date the expense was incurred
+3. Claimant enters Ammount and Currency of the expense
+4. Claimant Selects a category for the expense
+5. Claimant enters a description for the expense
+6. Claimant selects add expense item to save the item
+
+###### Exceptions
+
+2.1. Claimaint enters a date that is not within the Claim bounds
+2.2. System propmpts user to select a date within the appropriate range
 
 ###### Qualities
 
