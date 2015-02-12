@@ -340,16 +340,15 @@ A new expense item has been created and associated with the respective claim
 
 ###### Includes
 
-- UC.ListExpenseClaims
+- UC.ListExpenseItems
 
 ###### Extends
 
 ###### Related Artifacts
 
-- US01.03.01
-- US07.01.01
-- US07.03.01
-- US07.04.01
-- US07.05.01
+- US04.01.01
+- US04.02.01
+- US04.03.01
+- US04.04.01
 
 ###### Notes
