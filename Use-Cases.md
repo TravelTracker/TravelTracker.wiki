@@ -210,13 +210,13 @@ Claim summary is displayed
 
 1. User Enters claim summary activity
 2. System displays all information pertaining to that claim:
-	2.1) Name
-	2.2) Start & End Data
-	2.3) Claim Status
-	2.4) Destinations
-	2.5) Tags
-	2.6) Totals
-	2.7) Approver Comments
+2.1. Name
+2.2. Start & End Data
+2.3. Claim Status
+2.4. Destinations
+2.5. Tags
+2.6. Totals
+2.7. Approver Comments
 
 ###### Exceptions
 
