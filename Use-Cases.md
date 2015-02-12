@@ -322,12 +322,13 @@ A new expense item has been created and associated with the respective claim
 
 ###### Basic Flow
 
-1. Claimant enters expense item editor (for new expense item)
-2. Claimant enters Date the expense was incurred
-3. Claimant enters Ammount and Currency of the expense
-4. Claimant Selects a category for the expense
-5. Claimant enters a description for the expense
-6. Claimant selects add expense item to save the item
+1. System presents Expense Item editor with hints in the editable fields and the start date of the claim in the date field 
+2. Claimant enters expense item editor (for new expense item)
+3. Claimant enters Date the expense was incurred
+4. Claimant enters Ammount and Currency of the expense
+5. Claimant Selects a category for the expense
+6. Claimant enters a description for the expense
+7. Claimant selects add expense item to save the item
 
 ###### Exceptions
 
