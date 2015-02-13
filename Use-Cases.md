@@ -506,6 +506,111 @@ An existing expense item has been updated
 
 
 
+### UC.DeleteExpenseItem
+
+###### Actors
+
+- Claimant
+
+###### Goal
+
+- Claimant deletes an expense
+
+###### Trigger
+
+- Claimant long-presses on a listed expense, then selects the delete button
+
+###### Precondition
+
+- Claimant is logged in.
+
+###### Postcondition
+
+- Expense item is removed from system.
+
+###### Basic Flow
+
+1. System prompts user for delete confirmation
+2. Claimant confirms deletion
+3. System removes expense item
+4. System displays (updated) list of expense items
+
+###### Exceptions
+
+2 . Claimant cancels confirmation.  
+2 .1 System closes confirmation dialogue
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US04.07.01
+
+###### Notes
+
+
+
+
+
+### UC.ListExpenseItems
+
+###### Actors
+
+- User
+
+###### Goal
+
+- User views list of all expenses belonging to that claim
+
+###### Trigger
+
+- User selects view items from claim summary
+
+###### Precondition
+
+User is logged in
+
+###### Postcondition
+
+- Expense item list is displayed.
+
+###### Basic Flow
+
+1. System displays list of claim items from most recent to oldest, each displaying date expense occured, category, description, ammount spent, whether there is a picture reciept and completness indicator
+
+###### Exceptions
+
+1.1 No expenses items exist for this claim<br>
+1.2 A Hint of how to add an expense item is shown in place of the list<br>
+
+###### Qualities
+
+###### Constraints
+
+Only expenses belonging to the selected claim are shown
+
+###### Includes
+
+- UC.ViewExpenseClaim
+
+###### Extends
+
+###### Related Artifacts
+
+- US05.01.01
+
+###### Notes
+
+
+
+
+
 ### UC.ViewExpenseItem
 
 ###### Actors
@@ -549,8 +654,3 @@ User
 US04.05.01
 
 ###### Notes
-
-
-
-
-
