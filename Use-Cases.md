@@ -91,7 +91,6 @@ On success, new existing claim is changed.  Claim information is displayed.
 ###### Basic Flow
 
 1. Claimant selects existing claim.
-2. System displays data fields for claimant name, starting date of travel, ending date of travel, list of destinations, status, tags, total currency amounts, expenses, approver comments.
 3. Claimant selects an editable data field.
 4. System prompts for data input for selected field.
 5. Claimant enters data using prompt.
@@ -118,6 +117,8 @@ On success, new existing claim is changed.  Claim information is displayed.
 ###### Includes
 
 ###### Extends
+
+- UC.ViewExpenseClaim
 
 ###### Related Artifacts
 
@@ -286,11 +287,6 @@ Claim summary is displayed
 
 ###### Related Artifacts
 
-- US01.03.01
-- US07.01.01
-- US07.03.01
-- US07.04.01
-- US07.05.01
 
 ###### Notes
 
@@ -324,15 +320,8 @@ Claim summary is displayed with comment and Approve / Return widget
 
 1. Widget displayed at the bottom of screen to add comments and approve the claim
 2. Approver can view any field in the claim
-3. Approver can add a comment at the bottom
-4. Approver can denote the claim as approved or returned
-5. System records and saves the approvers name and what action he performed on the claim
 
 ###### Exceptions
-
-5.1 Approver attempted to approve a claim for which he was the claimant<br>
-5.2 System prompts approver that he cannot approve claims for which he is the claimant<br>
-5.3 No save is made and the claims status has not changed <br>
 
 ###### Qualities
 
@@ -348,10 +337,54 @@ Claim summary is displayed with comment and Approve / Return widget
 
 - US08.03.01
 - US08.04.01
-- US08.06.01
-- US08.07.01
-- US08.08.01
-- US08.09.01
+
+###### Notes
+
+
+
+
+
+### UC.ViewExpenseClaimClaimant
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant views the summary of a single claim
+
+###### Trigger
+
+Claimant clicks on a claim from the claims list
+
+###### Precondition
+
+Claimant is logged in as an Claimant
+
+###### Postcondition
+
+Claim summary is displayed with submission widget
+
+###### Basic Flow
+
+1. Widget displayed at the bottom of screen to save or submit claim
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+- UC.ViewExpenseClaim
+
+###### Related Artifacts
+
+- US01.03.01
 
 ###### Notes
 
@@ -419,7 +452,7 @@ A new expense item has been created and associated with the respective claim
 
 
 
-### UC.ViewExpenseItem
+### UC.EditExpenseItem
 
 ###### Actors
 
@@ -427,7 +460,7 @@ Claimant
 
 ###### Goal
 
-Claimaint creates a new expense item for an existing claim
+Claimaint edits an expense item for an existing claim
 
 ###### Trigger
 
@@ -435,26 +468,71 @@ Claimant selects add item from expense item list activity
 
 ###### Precondition
 
-UC.ListExpenseItems is completed
+- Logged in as claimant
 
 ###### Postcondition
 
-A new expense item has been created and associated with the respective claim
+An existing expense item has been updated
 
 ###### Basic Flow
 
-1. System presents Expense Item editor with hints in the editable fields and the start date of the claim in the date field 
-2. Claimant enters expense item editor (for new expense item)
-3. Claimant enters Date the expense was incurred
-4. Claimant enters Ammount and Currency of the expense
-5. Claimant Selects a category for the expense
-6. Claimant enters a description for the expense
-7. Claimant selects add expense item to save the item
+1. Claimant edits any field in the summary view
+2. System saves changes as they happen
 
 ###### Exceptions
 
-2.1 Claimaint enters a date that is not within the Claim bounds<br>
-2.2 System propmpts user to select a date within the appropriate range<br>
+1.1 Claimaint enters a date that is not within the Claim bounds<br>
+1.2 System propmpts user to select a date within the appropriate range<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.CreateExpenseItem
+
+###### Extends
+
+- UC.ViewExpenseItem
+
+###### Related Artifacts
+
+- US04.06.01
+
+###### Notes
+
+
+
+
+
+### UC.ViewExpenseItem
+
+###### Actors
+
+User
+
+###### Goal
+
+- User views the summary of an expense item
+
+###### Trigger
+
+- User selects expense item from item list
+
+###### Precondition
+
+- User is logged in
+
+###### Postcondition
+
+- Summary of expense item is displayed
+
+###### Basic Flow
+
+1.) System populates all fields of the expense item summary with data from the expense item
+
+###### Exceptions
 
 ###### Qualities
 
@@ -468,9 +546,11 @@ A new expense item has been created and associated with the respective claim
 
 ###### Related Artifacts
 
-- US04.01.01
-- US04.02.01
-- US04.03.01
-- US04.04.01
+US04.05.01
 
 ###### Notes
+
+
+
+
+
