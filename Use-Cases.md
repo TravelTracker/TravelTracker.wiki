@@ -300,6 +300,68 @@ Only claims belonging to the Claimant shall be displayed.
 
 
 
+### UC.FilterClaimsByTag
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant views list of all claims belonging to that Claimant, filtered by Tag name
+
+###### Trigger
+
+User enters text into filter box.
+
+###### Precondition
+
+UC.ListExpenseClaimsClaimant is completed.<br>
+Tag(s) Exist.
+
+###### Postcondition
+
+Filtered claim list is displayed.
+
+###### Basic Flow
+
+1. System lists claims.
+2. User enters a character into tag filter field.
+3. System filters list of claims with tags matching entered string.
+
+###### Exceptions
+
+2.1 User enters space character<br>
+2.2 System filter is unaffected<br>
+2.3 User enters another character<br>
+2.4 System filters by set union of space-delimited terms<br>
+
+###### Qualities
+
+Usability - US04.08.01
+
+Storage Performance - US06.04.01
+
+###### Constraints
+
+Only claims belonging to the Claimant shall be displayed.<br>
+Only claims with tags matching some or all of the search strings shall be displayed.<br>
+
+###### Includes
+
+###### Extends
+
+UC.ListExpenseClaimsClaimant
+
+###### Related Artifacts
+
+- US03.03.01
+
+###### Notes
+
+
+
+
 
 ### UC.ListExpenseClaimsApprover
 
