@@ -1437,3 +1437,103 @@ UC.ManageTags
 - US03.02.01
 
 ###### Notes
+
+
+### UC.LoginExistingUser
+
+###### Actors
+
+User
+
+###### Goal
+
+- Proceed passed the login screen to some saved application (or data) state
+
+###### Trigger
+
+- User launches app
+
+###### Precondition
+
+- Username (used to log in) exists in system
+
+###### Postcondition
+
+- User has access to all saved data for that username
+
+###### Basic Flow
+
+1. System displays login screen
+2. User enters username, selects login button
+3. System sets user as <username> and role to claimant
+4. System retrieves data from server for that user
+
+###### Exceptions
+
+4.1 Username doesn't exist<br>
+4.1.1 Behavior switches to UC.LoginNewUser <br>
+
+4.2 No connection to server<br>
+4.2.2 Prompt User, work in offline mode<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.LoginNewUser
+
+###### Extends
+
+###### Related Artifacts
+
+###### Notes
+
+
+
+
+
+### UC.LoginNewUser
+
+###### Actors
+
+User
+
+###### Goal
+
+- Proceed passed the login screen
+
+###### Trigger
+
+- User launches app
+
+###### Precondition
+
+###### Postcondition
+
+- User can proceed to use the app
+
+###### Basic Flow
+
+1. System displays login screen
+2. User enters username, selects login button
+3. System sets user as <username> and role to claimant
+4. System transitions to next screen
+
+###### Exceptions
+
+4.2 No connection to server <br>
+4.2.2 Prompt User, work in offline mode<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+###### Notes
