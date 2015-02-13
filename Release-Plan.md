@@ -13,7 +13,7 @@ Skeleton code of the offline portion of the model, including classes and method 
 ## Project Part 4 (Feb.24 - Mar. 16)
 In this part of the project, we will implement basic functionality for Claimant and Approver. Data will only be stored locally on the user's phone.
 
-### Use Cases
+### Use cases to implement
 * [UC.CreateExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/3)
 * [UC.EditExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/4)
 * [UC.ApproveExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/21)
@@ -44,8 +44,8 @@ Code review. Go over the current code base and make sure that style is consisten
 ## Project Part 5 (Mar. 17 - Apr. 7)
 In this part of the project, we will complete the application. This includes online storage and synchronization, tags and receipt photos.
 
-### Use Cases
-*
+### Use cases to implement
+* 
 
 ### Roadmap
 **Mar. 24 (???)**
