@@ -673,15 +673,72 @@ An existing expense item has been updated with a photo.
 
 ###### Includes
 
-- UC.CreateExpenseItem
-
 ###### Extends
 
+- UC.ViewExpenseItem
 - UC.EditExpenseItem
+- UC.CreateExpenseItem
 
 ###### Related Artifacts
 
 - US06.01.01
+
+###### Notes
+
+
+
+
+### UC.ViewPhotographReceipt
+
+###### Actors
+
+User
+
+###### Goal
+
+User views photograph for a receipt associated with an expense item.
+
+###### Trigger
+
+User chooses view photograph option from expense item view.
+
+###### Precondition
+
+- UC.PhotographReceipt is complete
+- UC.ViewExpenseItem is under way
+
+###### Postcondition
+
+An expanded version of receipt photo is displayed.
+
+###### Basic Flow
+
+1. Claimant selects view receipt photograph option.
+2. System expands view of photograph.
+3. Claimant chooses to close expanded view.
+4. System displays expense item info.
+
+###### Exceptions
+
+1.1 Photo does not yet exist<br>
+1.2 System goes to step 4<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+- UC.ViewExpenseItem
+- UC.EditExpenseItem
+- UC.CreateExpenseItem
+
+###### Related Artifacts
+
+- US06.02.01
+- US08.05.01
 
 ###### Notes
 
