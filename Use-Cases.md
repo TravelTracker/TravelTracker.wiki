@@ -667,9 +667,11 @@ Only expenses belonging to the selected claim are shown
 ###### Related Artifacts
 
 - US05.01.01
+- US08.04.01
 
 ###### Notes
 
+This is shared identically by Approvers and Claimants.
 
 
 
@@ -714,10 +716,12 @@ User
 
 ###### Related Artifacts
 
-US04.05.01
+- US04.05.01
+- US08.05.01
 
 ###### Notes
 
+This is shared identically between Approvers and Claimants
 
 
 
