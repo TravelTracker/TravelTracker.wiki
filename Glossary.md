@@ -30,7 +30,7 @@ The type of money used to pay for an Expense. Possible values are:
 **Sources**:
 * http://dictionary.reference.com/browse/currency
 
-### Receipt
+### Receipt (Photo)
 A photograph providing written proof of a payment which may be attached to an Expense.
 
 **Sources**:
