@@ -22,12 +22,10 @@ In this part of the project, we will implement basic functionality for Claimant 
 * [UC.ViewExpenseClaimClaimant](https://github.com/CMPUT301W15T07/TravelTracker/issues/14)
 * [UC.ViewExpenseClaimApprover](https://github.com/CMPUT301W15T07/TravelTracker/issues/13)
 * [UC.DeleteExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/10)
-
 * [UC.CreateExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/19)
 * [UC.ViewExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/23)
 * [UC.EditExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/16)
 * [UC.DeleteExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/17)
-
 * [UC.ListExpenseItems](https://github.com/CMPUT301W15T07/TravelTracker/issues/22)
 * [UC.ListExpenseClaimsApprover](https://github.com/CMPUT301W15T07/TravelTracker/issues/12)
 * [UC.ListExpenseClaimsClaimant](https://github.com/CMPUT301W15T07/TravelTracker/issues/11)
