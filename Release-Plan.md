@@ -29,7 +29,7 @@ Code review. Go over the current code base and make sure that style is consisten
 In this part of the project, we will complete the application. This includes online storage and synchronization, tags and receipt photos.
 
 ### Use Cases
-
+*
 
 ### Roadmap
 **Mar. 24 (???)**
