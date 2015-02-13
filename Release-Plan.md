@@ -46,7 +46,8 @@ Code review. Go over the current code base and make sure that style is consisten
 In this part of the project, we will complete the application. This includes online storage and synchronization, tags and receipt photos.
 
 ### Use cases to implement
-* 
+* [UC.PhotographReceipt](https://github.com/CMPUT301W15T07/TravelTracker/issues/29)
+* [UC.ViewPhotographReceipt](https://github.com/CMPUT301W15T07/TravelTracker/issues/30)
 
 ### Roadmap
 **Mar. 24 (???)**
