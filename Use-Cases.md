@@ -14,7 +14,8 @@ Claimant chooses New Claim option
 
 ###### Precondition
 
-Claimant is logged in
+- User is logged in
+- Claimant role is selected
 
 ###### Postcondition
 
@@ -82,7 +83,8 @@ Claimant selects an existing claim
 
 ###### Precondition
 
-Claimant is logged in
+- User is logged in
+- Claimant role is selected
 
 ###### Postcondition
 
@@ -152,7 +154,8 @@ Or, Claimant selects Delete Claim from Claim Info activity menu.
 
 ###### Precondition
 
-Claimant is logged in.
+- User is logged in
+- Claimant role is selected
 
 ###### Postcondition
 
@@ -189,7 +192,7 @@ Claim is removed from system.
 
 
 
-### UC.ListExpenseClaims
+### UC.ListExpenseClaimsClaimant
 
 ###### Actors
 
@@ -201,11 +204,12 @@ Claimant views list of all claims belonging to that Claimant
 
 ###### Trigger
 
-Claimant logs in.
+User logs in.
 
 ###### Precondition
 
-Claimant is logged in
+- User is logged in
+- Claimant role is selected (default)
 
 ###### Postcondition
 
@@ -251,15 +255,16 @@ Approver views list of all claims that have been submitted
 
 ###### Trigger
 
-Claimant logs in.
+User selects Approver role from Claims List.
 
 ###### Precondition
 
-Claimant is logged in
+- User is logged in
+- Approver role is selected
 
 ###### Postcondition
 
-Claim list is displayed
+List of submitted Claims is displayed
 
 ###### Basic Flow
 
@@ -356,15 +361,17 @@ Approver
 
 ###### Goal
 
-User views the summary of a single claim
+Approver views the summary of a single claim
 
 ###### Trigger
 
-User clicks on a claim from the claims list
+Approver clicks on a claim from the claims list
 
 ###### Precondition
 
-User is logged in as an Approver
+- User is logged in
+- Approver role selected
+- Submitted claim selected
 
 ###### Postcondition
 
@@ -414,7 +421,9 @@ Claimant clicks on a claim from the claims list
 
 ###### Precondition
 
-Claimant is logged in as an Claimant
+- User logged in
+- Claimant role selected
+- Claimant's claim is selected
 
 ###### Postcondition
 
@@ -462,7 +471,7 @@ Claimant selects add item from expense item list activity
 
 ###### Precondition
 
-UC.ListExpenseItems is completed
+UC.ListExpenseItemsClaimant is completed
 
 ###### Postcondition
 
@@ -470,18 +479,18 @@ A new expense item has been created and associated with the respective claim
 
 ###### Basic Flow
 
-1. System presents Expense Item editor with hints in the editable fields and the start date of the claim in the date field 
+1. System presents Expense Item editor with hints in the editable fields and the start date of the claim in the date field
 2. Claimant enters expense item editor (for new expense item)
 3. Claimant enters Date the expense was incurred
-4. Claimant enters Ammount and Currency of the expense
+4. Claimant enters Amount and Currency of the expense
 5. Claimant Selects a category for the expense
 6. Claimant enters a description for the expense
 7. Claimant selects add expense item to save the item
 
 ###### Exceptions
 
-2.1 Claimaint enters a date that is not within the Claim bounds<br>
-2.2 System propmpts user to select a date within the appropriate range<br>
+2.1 Claimant enters a date that is not within the Claim bounds<br>
+2.2 System prompts user to select a date within the appropriate range<br>
 
 ###### Qualities
 
