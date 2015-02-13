@@ -626,6 +626,68 @@ An existing expense item has been updated
 
 
 
+### UC.PhotographReceipt
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant photographs a receipt associated with an expense item.
+
+###### Trigger
+
+Claimant chooses photograph option from expense item view.
+
+###### Precondition
+
+- UC.EditExpenseItem is complete
+
+###### Postcondition
+
+An existing expense item has been updated with a photo.
+
+###### Basic Flow
+
+1. Claimant selects photograph receipt option.
+2. System prompts for camera app.
+3. Claimant chooses app.
+4. Claimant photographs receipt with app.
+5. System displays expense item info.
+
+###### Exceptions
+
+2.1 Claimant cancels app choice<br>
+2.2 System goes to step 5<br>
+
+4.1 Claimant cancels in camera app<br>
+4.2 System goes to step 5<br>
+
+5.1 Camera app does not return photo<br>
+5.2 System goes to step 5<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.CreateExpenseItem
+
+###### Extends
+
+- UC.EditExpenseItem
+
+###### Related Artifacts
+
+- US06.01.01
+
+###### Notes
+
+
+
+
 
 ### UC.DeleteExpenseItem
 
