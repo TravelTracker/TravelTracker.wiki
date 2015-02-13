@@ -16,6 +16,7 @@ In this part of the project, we will implement basic functionality for Claimant 
 ### Use cases to implement
 * [UC.CreateExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/3)
 * [UC.EditExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/4)
+* [UC.SubmitExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/28)
 * [UC.ApproveExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/21)
 * [UC.ReturnExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/20)
 * [UC.AddCommentToExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/18)
