@@ -714,7 +714,7 @@ US04.05.01
 
 
 
-### AddCommentToExpenseClaim
+### UC.AddCommentToExpenseClaim
 
 ###### Actors
 
@@ -756,5 +756,109 @@ Approver
 ###### Related Artifacts
 
 - US08.06.01
+
+###### Notes
+
+
+
+
+
+### UC.ReturnExpenseClaim
+
+###### Actors
+
+Approver
+
+###### Goal
+
+- Mark a claim as returned
+
+###### Trigger
+
+- Select an expense claim from claim list
+
+###### Precondition
+
+- Logged in as approver
+
+###### Postcondition
+
+- Claim has been denoted as returned system wide
+
+###### Basic Flow
+
+1. Approver Adds a comment for why the claim is being returned
+2. Approver selects return button at bottom of summary view
+3. System marks the claim as returned, and the claimant is able to make edits
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.AddCommentToExpenseClaim
+
+###### Extends
+
+- UC.ViewExpenseClaimApprover
+
+###### Related Artifacts
+
+- US08.07.01
+
+###### Notes
+
+
+
+
+
+### UC.ApproveExpenseClaim
+
+###### Actors
+
+Approver
+
+###### Goal
+
+- Mark a claim as approved
+
+###### Trigger
+
+- Select an expense claim from claim list
+
+###### Precondition
+
+- Logged in as approver
+
+###### Postcondition
+
+- Claim has been denoted as approved system wide
+
+###### Basic Flow
+
+1. Approver (optionally) Adds a comment
+2. Approver selects approve button at bottom of summary view
+3. System marks the claim as approved, and the claimant is able to make edits
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.AddCommentToExpenseClaim
+
+###### Extends
+
+- UC.ViewExpenseClaimApprover
+
+###### Related Artifacts
+
+- US08.08.01
 
 ###### Notes
