@@ -239,6 +239,60 @@ Only claims belonging to the Claimant shall be displayed.
 
 
 
+### UC.ListExpenseClaimsApprover
+
+###### Actors
+
+Approver
+
+###### Goal
+
+Approver views list of all claims that have been submitted
+
+###### Trigger
+
+Claimant logs in.
+
+###### Precondition
+
+Claimant is logged in
+
+###### Postcondition
+
+Claim list is displayed
+
+###### Basic Flow
+
+1. System displays all submitted expense claims showing for each claim: the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name
+2. The system sorts the claims based on starting date of travel, oldest first
+
+###### Exceptions
+
+1.1 No claims to display, A line of text "No submitted claims at this time" should be in place of the list
+
+###### Qualities
+
+###### Constraints
+
+Only claims with status submitted are displayed
+
+###### Includes
+
+###### Extends
+
+- UC.ListExpenseClaims
+
+###### Related Artifacts
+
+- US08.01.01
+- US08.02.01
+
+###### Notes
+
+
+
+
+
 ### UC.ViewExpenseClaim
 
 ###### Actors
@@ -654,3 +708,9 @@ User
 US04.05.01
 
 ###### Notes
+
+
+
+
+
+
