@@ -191,6 +191,64 @@ Claim is removed from system.
 
 
 
+### UC.SubmitExpenseClaim
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant submits a Claim to the Approvers.
+
+###### Trigger
+
+Claimant activates submission process.
+
+###### Precondition
+
+- User is logged in
+- Claimant role is selected
+- Completed Claim exists
+
+###### Postcondition
+
+Claim is changed to submitted status.
+
+###### Basic Flow
+
+1. User views an individual Claim.
+2. System prompts user for submit confirmation.
+3. User confirms submission.
+4. System changes Claim status to submitted.
+5. System displays (updated) Claim.
+
+###### Exceptions
+
+1 . Claim is not yet completed.
+1 .1 System does does not prompt for confirmation.
+1 .2 Claimant returns to 1.
+
+2 . Claimant cancels confirmation.  
+2 .1 System closes confirmation dialogue.
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US07.01.01
+
+###### Notes
+
+
+
+
 
 ### UC.ListExpenseClaimsClaimant
 
