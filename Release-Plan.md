@@ -1,4 +1,5 @@
 ## Project Part 3 (Feb. 14 - Feb. 23)
+### Roadmap
 [**Feb. 17**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P3%20-%20UML%20Diagram)
 Initial completed UML diagram of the app. Any concerns with the UML should be raised before the 18th.
 
@@ -9,10 +10,14 @@ After this point, we will avoid major changes to the UML diagram so that impleme
 Skeleton code of the offline portion of the model, including classes and method stubs. Some code can probably be reused from our solo assignments.
 
 ## Project Part 4 (Feb.24 - Mar. 16)
+In this part of the project, we will implement basic functionality for Claimant and Approver. Data will only be stored locally on the user's phone.
+
+### Use Cases
+* 
+
+### Roadmap
 [**Feb. 27**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Code%20Review%201)
 Code review. Go over the current code base and make sure that style is consistent and Javadoc is being used properly.
-
-***Use cases should start being implemented here!***
 
 [**Mar. 6**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Test%20Fixture%20for%20ElasticSearch)
 Test fixture for ElasticSearch. We should have an interface in place which "pretends" to be ElasticSearch, but actually just stores files locally.
@@ -21,6 +26,12 @@ Test fixture for ElasticSearch. We should have an interface in place which "pret
 Code review. Go over the current code base and make sure that style is consistent and Javadoc is being used properly.
 
 ## Project Part 5 (Mar. 17 - Apr. 7)
+In this part of the project, we will complete the application. This includes online storage and synchronization, tags and receipt photos.
+
+### Use Cases
+
+
+### Roadmap
 **Mar. 24 (???)**
 Power use estimation. Supposedly this happens in the second-to-last lab and some people come in with code to measure our apps, so we'll plan this when we have a better idea of when it's going to happen.
 
