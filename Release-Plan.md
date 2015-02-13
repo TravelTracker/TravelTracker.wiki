@@ -49,6 +49,11 @@ In this part of the project, we will complete the application. This includes onl
 * [UC.PhotographReceipt](https://github.com/CMPUT301W15T07/TravelTracker/issues/29)
 * [UC.ViewPhotographReceipt](https://github.com/CMPUT301W15T07/TravelTracker/issues/30)
 * [UC.DeletePhotographReceipt](https://github.com/CMPUT301W15T07/TravelTracker/issues/31)
+* [UC.FilterClaimsByTag](https://github.com/CMPUT301W15T07/TravelTracker/issues/32)
+* [UC.ManageTags](https://github.com/CMPUT301W15T07/TravelTracker/issues/33)
+* [UC.CreateTag](https://github.com/CMPUT301W15T07/TravelTracker/issues/34)
+* [UC.EditTag](https://github.com/CMPUT301W15T07/TravelTracker/issues/35)
+* [UC.DeleteTag](https://github.com/CMPUT301W15T07/TravelTracker/issues/36)
 
 ### Roadmap
 **Mar. 24 (???)**
