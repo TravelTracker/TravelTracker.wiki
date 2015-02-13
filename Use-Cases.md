@@ -242,19 +242,19 @@ Only claims belonging to the Claimant shall be displayed.
 
 ###### Actors
 
-Claimant
+User
 
 ###### Goal
 
-Claimaint views the summary of a single claim
+User views the summary of a single claim
 
 ###### Trigger
 
-Claimaint clicks on a claim from the claims list
+User clicks on a claim from the claims list
 
 ###### Precondition
 
-Claimant is logged in
+User is logged in
 
 ###### Postcondition
 
@@ -298,7 +298,128 @@ Claim summary is displayed
 
 
 
+### UC.ViewExpenseClaimApprover
+
+###### Actors
+
+Approver
+
+###### Goal
+
+User views the summary of a single claim
+
+###### Trigger
+
+User clicks on a claim from the claims list
+
+###### Precondition
+
+User is logged in as an Approver
+
+###### Postcondition
+
+Claim summary is displayed with comment and Approve / Return widget
+
+###### Basic Flow
+
+1. Widget displayed at the bottom of screen to add comments and approve the claim
+2. Approver can view any field in the claim
+3. Approver can add a comment at the bottom
+4. Approver can denote the claim as approved or returned
+5. System records and saves the approvers name and what action he performed on the claim
+
+###### Exceptions
+
+5.1 Approver attempted to approve a claim for which he was the claimant<br>
+5.2 System prompts approver that he cannot approve claims for which he is the claimant<br>
+5.3 No save is made and the claims status has not changed <br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+- UC.ViewExpenseClaim
+
+###### Related Artifacts
+
+- US08.03.01
+- US08.04.01
+- US08.06.01
+- US08.07.01
+- US08.08.01
+- US08.09.01
+
+###### Notes
+
+
+
+
+
 ### UC.CreateExpenseItem
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimaint creates a new expense item for an existing claim
+
+###### Trigger
+
+Claimant selects add item from expense item list activity
+
+###### Precondition
+
+UC.ListExpenseItems is completed
+
+###### Postcondition
+
+A new expense item has been created and associated with the respective claim
+
+###### Basic Flow
+
+1. System presents Expense Item editor with hints in the editable fields and the start date of the claim in the date field 
+2. Claimant enters expense item editor (for new expense item)
+3. Claimant enters Date the expense was incurred
+4. Claimant enters Ammount and Currency of the expense
+5. Claimant Selects a category for the expense
+6. Claimant enters a description for the expense
+7. Claimant selects add expense item to save the item
+
+###### Exceptions
+
+2.1 Claimaint enters a date that is not within the Claim bounds<br>
+2.2 System propmpts user to select a date within the appropriate range<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.ListExpenseItems
+
+###### Extends
+
+###### Related Artifacts
+
+- US04.01.01
+- US04.02.01
+- US04.03.01
+- US04.04.01
+
+###### Notes
+
+
+
+
+
+### UC.ViewExpenseItem
 
 ###### Actors
 
