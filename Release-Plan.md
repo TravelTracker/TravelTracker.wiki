@@ -1,0 +1,40 @@
+## Project Part 3 (Feb. 14 - Feb. 23)
+[**Feb. 17**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P3%20-%20UML%20Diagram)
+Initial completed UML diagram of the app. Any concerns with the UML should be raised before the 18th.
+
+**Feb. 18**
+After this point, we will avoid major changes to the UML diagram so that implementation can start.
+
+[**Feb. 23**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P3%20-%20Skeleton%20Code)
+Skeleton code of the offline portion of the model, including classes and method stubs. Some code can probably be reused from our solo assignments.
+
+## Project Part 4 (Feb.24 - Mar. 16)
+[**Feb. 27**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Code%20Review%201)
+Code review. Go over the current code base and make sure that style is consistent and Javadoc is being used properly.
+
+***Use cases should start being implemented here!***
+
+[**Mar. 6**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Test%20Fixture%20for%20ElasticSearch)
+Test fixture for ElasticSearch. We should have an interface in place which "pretends" to be ElasticSearch, but actually just stores files locally.
+
+[**Mar. 13**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Code%20Review%202)
+Code review. Go over the current code base and make sure that style is consistent and Javadoc is being used properly.
+
+## Project Part 5 (Mar. 17 - Apr. 7)
+**Mar. 24 (???)**
+Power use estimation. Supposedly this happens in the second-to-last lab and some people come in with code to measure our apps, so we'll plan this when we have a better idea of when it's going to happen.
+
+[**Mar. 27**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P5%20-%20Elasticsearch%20Integration)
+Functioning ElasticSearch integration (both server- and client-side).
+
+**Mar. 28**
+Refactoring should start here. "Run the JDeodorant tool for suggesting potential refactorings in your design. Consider Implementing the refactorings (as deemed reasonable), and describe some of the refactorings (done and not done) in a separate page in your team wiki. At least 1 reasonable paragraph must be provided on the wiki."
+
+**Mar. 31 (???)**
+Project presentation (probably using a branch that isn't in the middle of being refactored). This will probably happen in the last lab. "Provide an engaging live demo. Do not play your demo video with audio. If it has audio, talk over it. Make sure your presentation is LIVE."
+
+**Apr. 5**
+Reuse statement. "Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki."
+
+[**Apr. 5**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P5%20-%20Code%20Review%203)
+At the same time, we should do our last code review. Go over the current code base and make sure that style is consistent and Javadoc is being used properly.
