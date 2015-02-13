@@ -714,3 +714,47 @@ US04.05.01
 
 
 
+### AddCommentToExpenseClaim
+
+###### Actors
+
+Approver
+
+###### Goal
+
+- Attach a comment to a submitted claim
+
+###### Trigger
+
+- Select an expense claim from Expense Claim List
+
+###### Precondition
+
+- Logged in as approver
+
+###### Postcondition
+
+- Comment is added to expense claim
+
+###### Basic Flow
+
+1. Approver types his comment in the comment field at the bottom of the Claim Summary
+2. Approver then selects return or approve according to the action he wants to perform on the claim.
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+- UC.ViewExpenseClaimApprover
+
+###### Related Artifacts
+
+- US08.06.01
+
+###### Notes
