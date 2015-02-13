@@ -9,11 +9,28 @@ After this point, we will avoid major changes to the UML diagram so that impleme
 [**Feb. 23**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P3%20-%20Skeleton%20Code)
 Skeleton code of the offline portion of the model, including classes and method stubs. Some code can probably be reused from our solo assignments.
 
+
 ## Project Part 4 (Feb.24 - Mar. 16)
 In this part of the project, we will implement basic functionality for Claimant and Approver. Data will only be stored locally on the user's phone.
 
 ### Use Cases
-* 
+* [UC.CreateExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/3)
+* [UC.EditExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/4)
+* [UC.ApproveExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/21)
+* [UC.ReturnExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/20)
+* [UC.AddCommentToExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/18)
+* [UC.ViewExpenseClaimClaimant](https://github.com/CMPUT301W15T07/TravelTracker/issues/14)
+* [UC.ViewExpenseClaimApprover](https://github.com/CMPUT301W15T07/TravelTracker/issues/13)
+* [UC.DeleteExpenseClaim](https://github.com/CMPUT301W15T07/TravelTracker/issues/10)
+
+* [UC.CreateExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/19)
+* [UC.ViewExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/23)
+* [UC.EditExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/16)
+* [UC.DeleteExpenseItem](https://github.com/CMPUT301W15T07/TravelTracker/issues/17)
+
+* [UC.ListExpenseItems](https://github.com/CMPUT301W15T07/TravelTracker/issues/22)
+* [UC.ListExpenseClaimsApprover](https://github.com/CMPUT301W15T07/TravelTracker/issues/12)
+* [UC.ListExpenseClaimsClaimant](https://github.com/CMPUT301W15T07/TravelTracker/issues/11)
 
 ### Roadmap
 [**Feb. 27**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Code%20Review%201)
@@ -24,6 +41,7 @@ Test fixture for ElasticSearch. We should have an interface in place which "pret
 
 [**Mar. 13**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Code%20Review%202)
 Code review. Go over the current code base and make sure that style is consistent and Javadoc is being used properly.
+
 
 ## Project Part 5 (Mar. 17 - Apr. 7)
 In this part of the project, we will complete the application. This includes online storage and synchronization, tags and receipt photos.
