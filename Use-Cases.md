@@ -1107,3 +1107,271 @@ Approver
 - US08.08.01
 
 ###### Notes
+
+
+
+
+### UC.ApproveExpenseClaim
+
+###### Actors
+
+Approver
+
+###### Goal
+
+- Mark a claim as approved
+
+###### Trigger
+
+- Select an expense claim from claim list
+
+###### Precondition
+
+- Logged in as approver
+
+###### Postcondition
+
+- Claim has been denoted as approved system wide
+
+###### Basic Flow
+
+1. Approver (optionally) Adds a comment
+2. Approver selects approve button at bottom of summary view
+3. System marks the claim as approved, and the claimant is able to make edits
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.AddCommentToExpenseClaim
+
+###### Extends
+
+- UC.ViewExpenseClaimApprover
+
+###### Related Artifacts
+
+- US08.08.01
+
+###### Notes
+
+
+
+
+### UC.ManageTags
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+View list of Tags.
+
+###### Trigger
+
+Select manage tags option.
+
+###### Precondition
+
+- User is logged in
+- Claimant role selected
+
+###### Postcondition
+
+Tags are listed
+
+###### Basic Flow
+
+1. Claimant chooses to manage tags.
+2. System displays list of tags.
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US03.02.01
+
+###### Notes
+
+
+
+
+### UC.CreateTag
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Add Tag to list of Tags
+
+###### Trigger
+
+Select add tag option.
+
+###### Precondition
+
+UC.ManageTags is completed
+
+###### Postcondition
+
+Newly created Tag is listed
+
+###### Basic Flow
+
+1. Claimant chooses to add tag.
+2. System prompts for name and confirmation of new tag.
+3. Claimant enters name of new tag.
+4. Claimant chooses to save new tag.
+5. System closes confirmation, displays list of Tags
+
+###### Exceptions
+
+2.1 User cancels Tag addition.
+2.2 System goes to Step 5.
+
+4.1 User has entered illegal Tag name.
+4.2 System warns of illegal name.
+4.3 System returns to step 2
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+UC.ManageTags
+
+###### Related Artifacts
+
+- US03.02.01
+
+###### Notes
+
+
+
+
+### UC.EditTag
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Change name of a Tag..
+
+###### Trigger
+
+Select change tag name option.
+
+###### Precondition
+
+- Tag exists
+- UC.ManageTags is completed
+
+###### Postcondition
+
+Newly modified Tag is listed.  Changes apply to all Claims owned by Claimant.
+
+###### Basic Flow
+
+1. Claimant chooses to rename tag.
+2. System prompts for name and confirmation of new name.
+3. Claimant enters name of new tag.
+4. Claimant chooses to save new tag.
+5. System closes confirmation, displays list of Tags
+
+###### Exceptions
+
+2.1 User cancels Tag rename.
+2.2 System goes to Step 5.
+
+4.1 User has entered illegal Tag name.
+4.2 System warns of illegal name.
+4.3 System returns to step 2
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+UC.ManageTags
+
+###### Related Artifacts
+
+- US03.02.01
+
+###### Notes
+
+
+
+### UC.DeleteTag
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Remove Tag.
+
+###### Trigger
+
+Select delete tag option.
+
+###### Precondition
+
+- Tag exists
+- UC.ManageTags is completed
+
+###### Postcondition
+
+Deleted Tag removed from list.  Changes apply to all Claims owned by Claimant.
+
+###### Basic Flow
+
+1. Claimant chooses to delete tag.
+2. System prompts for confirmation of tag deletion.
+3. Claimant chooses to delete tag.
+4. System closes confirmation, displays list of Tags
+
+###### Exceptions
+
+2.1 User cancels Tag delete.
+2.2 System goes to Step 4.
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+UC.ManageTags
+
+###### Related Artifacts
+
+- US03.02.01
+
+###### Notes
