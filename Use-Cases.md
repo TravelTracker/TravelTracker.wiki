@@ -745,6 +745,61 @@ An expanded version of receipt photo is displayed.
 
 
 
+### UC.DeletePhotographReceipt
+
+###### Actors
+
+Claimant
+
+###### Goal
+
+Claimant deletes photograph for a receipt associated with an expense item.
+
+###### Trigger
+
+User chooses delete photograph option from expense item view.
+
+###### Precondition
+
+- UC.PhotographReceipt is complete
+- UC.ViewExpenseItem is under way
+
+###### Postcondition
+
+The photo is deleted from the expense item.
+
+###### Basic Flow
+
+1. Claimant selects delete receipt photograph option.
+2. System displays confirmation to delete photograph.
+3. Claimant confirms photo delete.
+4. System displays expense item info.
+
+###### Exceptions
+
+2.1 Claimant cancels confirmation<br>
+2.2 System goes to step 4<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+- UC.ViewExpenseItem
+- UC.EditExpenseItem
+- UC.CreateExpenseItem
+
+###### Related Artifacts
+
+- US06.03.01
+
+###### Notes
+
+
+
 
 ### UC.DeleteExpenseItem
 
