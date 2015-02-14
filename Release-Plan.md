@@ -68,7 +68,7 @@ Functioning ElasticSearch integration (both server- and client-side).
 Refactoring should start here. "Run the JDeodorant tool for suggesting potential refactorings in your design. Consider Implementing the refactorings (as deemed reasonable), and describe some of the refactorings (done and not done) in a separate page in your team wiki. At least 1 reasonable paragraph must be provided on the wiki."
 
 **Mar. 31 (???)**
-Project presentation (probably using a branch that isn't in the middle of being refactored). This will probably happen in the last lab. "Provide an engaging live demo. Do not play your demo video with audio. If it has audio, talk over it. Make sure your presentation is LIVE."
+Project presentation (using a branch that isn't in the middle of being refactored). This will probably happen in the last lab, though we haven't been told the exact date. "Provide an engaging live demo. Do not play your demo video with audio. If it has audio, talk over it. Make sure your presentation is LIVE."
 
 **Apr. 5**
 Reuse statement. "Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki."
