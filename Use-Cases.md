@@ -58,6 +58,7 @@ On success, new expense claim is created.  Claim information is displayed.
 - US01.02.01
 - US01.06.01
 - US03.01.01
+- US09.01.01
 
 ###### Notes
 
@@ -85,6 +86,7 @@ Claimant selects an existing claim
 
 - User is logged in
 - Claimant role is selected
+- Claim is editable (in progress or returned)
 
 ###### Postcondition
 
@@ -126,7 +128,9 @@ On success, new existing claim is changed.  Claim information is displayed.
 
 - US01.04.01
 - US07.03.01
+- US07.04.01
 - US07.05.01
+- US09.01.01
 
 ###### Notes
 
@@ -184,6 +188,7 @@ Claim is removed from system.
 ###### Related Artifacts
 
 - US01.05.01
+- US09.01.01
 
 ###### Notes
 
@@ -242,6 +247,7 @@ Claim is changed to submitted status.
 ###### Related Artifacts
 
 - US07.01.01
+- US07.02.01
 
 ###### Notes
 
@@ -293,6 +299,7 @@ Only claims belonging to the Claimant shall be displayed.
 
 - US02.01.01
 - US02.02.01
+- US07.04.01
 
 ###### Notes
 
@@ -463,6 +470,7 @@ Claim summary is displayed
 
 ###### Related Artifacts
 
+- US07.04.01
 
 ###### Notes
 
@@ -623,6 +631,7 @@ A new expense item has been created and associated with the respective claim
 - US04.02.01
 - US04.03.01
 - US04.04.01
+- US09.01.01
 
 ###### Notes
 
@@ -675,6 +684,7 @@ An existing expense item has been updated
 ###### Related Artifacts
 
 - US04.06.01
+- US09.01.01
 
 ###### Notes
 
@@ -901,6 +911,7 @@ The photo is deleted from the expense item.
 ###### Related Artifacts
 
 - US04.07.01
+- US09.01.01
 
 ###### Notes
 
@@ -1104,6 +1115,7 @@ Approver
 ###### Related Artifacts
 
 - US08.07.01
+- US08.08.01
 
 ###### Notes
 
@@ -1156,6 +1168,7 @@ Approver
 ###### Related Artifacts
 
 - US08.08.01
+- US08.09.01
 
 ###### Notes
 
