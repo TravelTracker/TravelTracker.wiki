@@ -30,6 +30,8 @@ In this part of the project, we will implement basic functionality for Claimant 
 * [UC.ListExpenseItems](https://github.com/CMPUT301W15T07/TravelTracker/issues/22)
 * [UC.ListExpenseClaimsApprover](https://github.com/CMPUT301W15T07/TravelTracker/issues/12)
 * [UC.ListExpenseClaimsClaimant](https://github.com/CMPUT301W15T07/TravelTracker/issues/11)
+* [UC.LoginNewUser](https://github.com/CMPUT301W15T07/TravelTracker/issues/44)
+* [UC.LoginExistingUser](https://github.com/CMPUT301W15T07/TravelTracker/issues/43)
 
 ### Roadmap
 [**Feb. 27**](https://github.com/CMPUT301W15T07/TravelTracker/milestones/P4%20-%20Code%20Review%201)
