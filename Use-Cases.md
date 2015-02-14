@@ -149,8 +149,7 @@ Claimant deletes a Claim.
 
 ###### Trigger
 
-Claimant long-presses on a listed Claim.  
-Or, Claimant selects Delete Claim from Claim Info activity menu.
+Claimant selects Delete Claim option.
 
 ###### Precondition
 
@@ -262,7 +261,7 @@ Claimant views list of all claims belonging to that Claimant
 
 ###### Trigger
 
-User logs in.
+User logs in or chooses list claims option.
 
 ###### Precondition
 
@@ -460,8 +459,6 @@ Claim summary is displayed
 
 ###### Includes
 
-- UC.ListExpenseClaims
-
 ###### Extends
 
 ###### Related Artifacts
@@ -618,8 +615,6 @@ A new expense item has been created and associated with the respective claim
 
 ###### Includes
 
-- UC.ListExpenseItems
-
 ###### Extends
 
 ###### Related Artifacts
@@ -673,11 +668,9 @@ An existing expense item has been updated
 
 ###### Includes
 
-- UC.CreateExpenseItem
+- UC.ViewExpenseItem
 
 ###### Extends
-
-- UC.ViewExpenseItem
 
 ###### Related Artifacts
 
@@ -954,8 +947,6 @@ Only expenses belonging to the selected claim are shown
 
 ###### Includes
 
-- UC.ViewExpenseClaim
-
 ###### Extends
 
 ###### Related Artifacts
@@ -1003,8 +994,6 @@ User
 ###### Constraints
 
 ###### Includes
-
-- UC.ListExpenseItems
 
 ###### Extends
 
