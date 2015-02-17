@@ -23,6 +23,8 @@ Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](
     * params
     * returns
     * description if method name isn't enough
+  3. Attributes
+    * description
 
 ## Component ID Naming Scheme
 Since every view ID is placed into the global `R.id` namespace it has been agreed that IDs should be manually namespaced. This means that a `TextView` in the `ClaimInfo` activity should have the ID `ClaimInfoTextView` or `ClaimInfoUsefulName`. Please keep the prefix consistent. (Discussed in issue [#41](https://github.com/CMPUT301W15T07/TravelTracker/issues/41).)
