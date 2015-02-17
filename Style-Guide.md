@@ -26,3 +26,6 @@ Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](
 
 ## Component ID Naming Scheme
 Since every view ID is placed into the global `R.id` namespace it has been agreed that IDs should be manually namespaced. This means that a `TextView` in the `ClaimInfo` activity should have the ID `ClaimInfoTextView` or `ClaimInfoUsefulName`. Please keep the prefix consistent.
+
+## Listeners Over XML For Callbacks
+It has been agreed that listeners provide better organization and readability over specifying button (or similar) callback methods.
