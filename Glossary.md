@@ -111,5 +111,10 @@ The different states are:
 # Technical Terms
 Terms specific to system development.
 
-- ***Backend Storage***: Model data storage local to phone.
-- ***Remote Storage***: Model data storage on ElasticSearch servers.
+* **Data Source**: An interface that provides access to data. Whether the data is provided from Backend Storage, Remote Storage, both, or neither (generated at runtime) is up to the implementation of the data source.
+* **Backend Storage**: Model data storage local to phone.
+* **Remote Storage**: Model data storage on ElasticSearch servers.
+
+**Sources**:
+* https://eclass.srv.ualberta.ca/pluginfile.php/1889237/mod_resource/content/1/06-Testing.pdf
+* http://searchdatacenter.techtarget.com/definition/back-end
