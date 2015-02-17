@@ -6,7 +6,7 @@ If you have any questions and can't find an answer please ask or notify other te
 Any cases deemed exceptional or that are not defined in the Google Java Style Guide but are relevant are defined here.
 
 ## Anonymous, Inner, or Standalone Classes
-Please follow this guide when in doubt about when to use each. (Discussed in issue [#9](https://github.com/CMPUT301W15T07/TravelTracker/issues/9))
+Please follow this guide when in doubt about when to use each. (Discussed in issue [#9](https://github.com/CMPUT301W15T07/TravelTracker/issues/9).)
   1. If there is an opportunity for code reuse -> Standalone class
   2. If there is more than one method to implement -> Nested class
   3. If readability will be hampered using an Anonymous class -> Nested Class
@@ -14,7 +14,7 @@ Please follow this guide when in doubt about when to use each. (Discussed in iss
   5. Use an Anonymous class
 
 ## Javadoc Style
-Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](https://github.com/CMPUT301W15T07/TravelTracker/issues/9))
+Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](https://github.com/CMPUT301W15T07/TravelTracker/issues/9).)
   1. All Public Methods (except getters/setters)
     * params
     * returns
@@ -25,7 +25,7 @@ Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](
     * description if method name isn't enough
 
 ## Component ID Naming Scheme
-Since every view ID is placed into the global `R.id` namespace it has been agreed that IDs should be manually namespaced. This means that a `TextView` in the `ClaimInfo` activity should have the ID `ClaimInfoTextView` or `ClaimInfoUsefulName`. Please keep the prefix consistent.
+Since every view ID is placed into the global `R.id` namespace it has been agreed that IDs should be manually namespaced. This means that a `TextView` in the `ClaimInfo` activity should have the ID `ClaimInfoTextView` or `ClaimInfoUsefulName`. Please keep the prefix consistent. (Discussed in issue [#41](https://github.com/CMPUT301W15T07/TravelTracker/issues/41).)
 
 ## Listeners Over XML For Callbacks
-It has been agreed that listeners provide better organization and readability over specifying button (or similar) callback methods.
+It has been agreed that listeners provide better organization and readability over specifying button (or similar) callback methods. (Discussed in issue [#40](https://github.com/CMPUT301W15T07/TravelTracker/issues/40).)
