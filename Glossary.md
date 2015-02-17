@@ -118,3 +118,4 @@ Terms specific to system development.
 **Sources**:
 * https://eclass.srv.ualberta.ca/pluginfile.php/1889237/mod_resource/content/1/06-Testing.pdf
 * http://searchdatacenter.techtarget.com/definition/back-end
+* https://technet.microsoft.com/en-us/library/cc759742%28v=ws.10%29.aspx#w2k3tr_rss_what_phzf
