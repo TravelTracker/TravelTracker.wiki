@@ -6,7 +6,8 @@
 [[Style Guide]]
 
 ## Implementation
-[[Use Cases]]
+[[Use Cases]]    
+[[Current UML]]
 
 ## UI Related
 [[UI Layout Diagram]]    
