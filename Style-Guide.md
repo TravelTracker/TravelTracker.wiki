@@ -31,3 +31,6 @@ Since every view ID is placed into the global `R.id` namespace it has been agree
 
 ## Listeners Over XML For Callbacks
 It has been agreed that listeners provide better organization and readability over specifying button (or similar) callback methods. (Discussed in issue [#40](https://github.com/CMPUT301W15T07/TravelTracker/issues/40).)
+
+## Use XML For Strings
+All possible strings should be placed into the strings.xml. No strings should be hard coded. The strings.xml file should also remain neatly sorted. First by activity if used in xml or by class if used dynamically. Use best judgement on the organization of them within each category. ((Discussed in issue [#42](https://github.com/CMPUT301W15T07/TravelTracker/issues/42).)
