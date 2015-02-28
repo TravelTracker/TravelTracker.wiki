@@ -27,7 +27,7 @@ Please follow this guide when in doubt about Javadocs. (Discussed in issue [#9](
     * description
 
 ## Component ID Naming Scheme
-Since every view ID is placed into the global `R.id` namespace it has been agreed that IDs should be manually namespaced. This means that a `TextView` in the `ClaimInfo` activity should have the ID `ClaimInfoTextView` or `ClaimInfoUsefulName`. Please keep the prefix consistent. (Discussed in issue [#41](https://github.com/CMPUT301W15T07/TravelTracker/issues/41).)
+Since every view ID is placed into the global `R.id` namespace it has been agreed that IDs should be manually namespaced using their parent activity's name (exclude "activity"), formatted in camelCase, and suffixed by their type. This means that a `TextView` in the `ClaimInfoActivity` activity should have the ID `claimInfoTextView` or `claimInfoUsefulNameTextView` if there is a need to differentiate. Please keep the prefix consistent. (Discussed in issue [#41](https://github.com/CMPUT301W15T07/TravelTracker/issues/41).)
 
 ## Listeners Over XML For Callbacks
 It has been agreed that listeners provide better organization and readability over specifying button (or similar) callback methods. (Discussed in issue [#40](https://github.com/CMPUT301W15T07/TravelTracker/issues/40).)
