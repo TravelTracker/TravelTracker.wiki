@@ -1,6 +1,6 @@
 Below is the curent UML models for all aspects of TravelTracker.    
 # Model UML
-![Model UML](https://github.com/CMPUT301W15T07/TravelTracker/blob/master/doc/data_model_uml.png)
+![Model UML](https://github.com/CMPUT301W15T07/TravelTracker/blob/master/doc/Model_UML.png)
 
 # DataSource UML
 ![DataSource UML](https://github.com/CMPUT301W15T07/TravelTracker/blob/master/doc/datasource_uml.png)
