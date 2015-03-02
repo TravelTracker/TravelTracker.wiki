@@ -42,6 +42,13 @@ A user is "anyone who uses a computer or network service," such as this app.
 **Sources**:
 * http://en.wikipedia.org/wiki/User_(computing) - February 9th, 2015
 
+### Role
+What the User is currently acting as. Either Claimant or Approver. A Role is used to define what permissions the User has, including what they are able to see and do.
+
+**Sources**:
+* http://www.inmotionhosting.com/support/edu/phpbb/managing-permissions/edit-roles - March 1st, 2015
+* http://codex.wordpress.org/Roles_and_Capabilities - March 1st, 2015
+
 ### Claimant
 A User who creates and edits Claims.
 
