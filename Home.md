@@ -3,7 +3,7 @@
 ## Internal Information
 [[Glossary]]    
 [[Release Plan]]    
-[[Style Guide]]
+[[Style Guide]]    
 [[Miscellaneous]]
 
 ## Implementation
