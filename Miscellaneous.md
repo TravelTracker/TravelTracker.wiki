@@ -1,0 +1,7 @@
+## Unit testing
+For unit tests, only use the [ActivityInstrumentationTestCase2](http://developer.android.com/reference/android/test/ActivityInstrumentationTestCase2.html) if you need to test behaviour across multiple activities. Prefer to use [ActivityUnitTestCase](http://developer.android.com/reference/android/test/ActivityUnitTestCase.html), which allows for easy testing within a single Activity. It captures Intents instead of carrying them out, saving testing time and improving reliability.
+
+## Save/undo
+Activities should not send data to the server until the user has confirmed by pressing a "save" button, which should be displayed as a checkmark in the top-left corner instead of the usual ["Up" button](http://developer.android.com/training/implementing-navigation/ancestral.html). Instead, data should be left in layout views, or if necessary (such as with a date), in an attribute in the Activity.
+
+If the user presses the back button or chooses "discard changes" from the drop-down menu, they will be shown a prompt asking if they want to discard changes. If the user agrees, then the changes are discarded. If the document being edited was new (e.g. a new claim), then it will be deleted.
