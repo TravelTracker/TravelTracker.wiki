@@ -4,6 +4,7 @@
 [[Glossary]]    
 [[Release Plan]]    
 [[Style Guide]]
+[[Miscellaneous]]
 
 ## Implementation
 [[Use Cases]]    
