@@ -81,5 +81,7 @@ Reuse statement. "Document instances of software reuse. Give proper credit to th
 Project presentation (using a branch that isn't in the middle of being refactored). This will probably happen in the last lab, though we haven't been told the exact date. "Provide an engaging live demo. Do not play your demo video with audio. If it has audio, talk over it. Make sure your presentation is LIVE."
 
 ## Future iterations
-* **Decrease network usage.** Currently, our client takes a naive approach and polls everything whenever it polls the server. A better approach would be have the server alert clients to which files have been updated.
+* **Improved error handling.** Most data retrieval errors are currently handled by displaying a toast. Some cases may be better handled by reattempting (possibly silently).
+* **Smarter server polling.** Currently, our client takes a naive approach and polls everything whenever it polls the server. A better approach would be have the server alert clients to which files have been updated.
+* **Reduced calls to `getAllX()`** We often have to retrieve the full list of some set of objects, then filter client-side. It would be more efficient to do so server-side.
 * **Improve handling of user accounts.** Identity theft is very easy with no passwords, and users with the same name also have to share an account. Adding account creation and passwords would improve both of these issues.
