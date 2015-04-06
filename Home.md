@@ -14,5 +14,5 @@
 [[UI Layout Diagram]]    
 [[Storyboard Sequence]]
 
-# Submission Information
+## Submission Information
 [[Refactoring]]
