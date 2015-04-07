@@ -1539,3 +1539,367 @@ User
 ###### Related Artifacts
 
 ###### Notes
+
+
+
+
+
+### UC.SelectGeolocation
+
+###### Actors
+
+User
+
+###### Goal
+
+- Retrieve a geolocation
+
+###### Trigger
+
+- Add location selected in supporting operation
+
+###### Precondition
+
+- Device has GPS connectivity
+
+###### Postcondition
+
+- Destination is returned, or action is cancelled
+
+###### Basic Flow
+
+1. System displays dialog where user can use their current location or select one on a map
+2. User makes selection (See included usecases)
+3. User selects OK or Cancle
+3. Geolocation is returned to calling activity or action is cancelled
+
+###### Exceptions
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.SelectGeolocationFromMap
+- UC.SelectCurrentGeoLocation
+
+###### Extends
+
+###### Related Artifacts
+
+- US10.01.01
+- US10.03.01
+
+###### Notes
+
+
+
+
+
+### UC.SelectGeolocationFromMap
+
+###### Actors
+
+User
+
+###### Goal
+
+- Select a geolocation from a map
+
+###### Trigger
+
+- User chooses to add a geolocation from map in geolocation selection dialog
+
+###### Precondition
+
+- Device has GPS connectivity
+
+###### Postcondition
+
+- Geolocation is returned, or action is cancelled
+
+###### Basic Flow
+
+1. System displays activity with an interactive map and a message specifying how to select a location
+2. User taps on location they would like to set for the returned geolocation
+3. System returns to previous activity with geolocation selection dialog open
+4. System inserts thumbnail of selected location into dialog
+
+###### Exceptions
+
+1.1 Map cannot display current location<br>
+1.1.1 System displays message warning of no GPS connectivity<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US10.02.01
+
+###### Notes
+
+
+
+
+
+### UC.SelectCurrentGeolocation
+
+###### Actors
+
+User
+
+###### Goal
+
+- Get the users current geolocation
+
+###### Trigger
+
+- User chooses to use current geolocation in geolocation selection dialog
+
+###### Precondition
+
+- Device has GPS connectivity
+
+###### Postcondition
+
+- Geolocation is returned, or action is cancelled
+
+###### Basic Flow
+
+1. User selects "Set to Current Location" in geolocation selection dialog
+2. System updates static image in geolocation selection dialog to reflect current location
+
+###### Exceptions
+
+1.1 No GPS connectivity<br>
+1.1.1 System displays message warning of no GPS connectivity<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US10.02.01
+
+###### Notes
+
+
+
+
+
+### UC.AttachGeoLocationToDestination
+
+###### Actors
+
+User
+
+###### Goal
+
+- Associate a geolocation with a destination
+
+###### Trigger
+
+- Add location button selected in Destination Editor
+
+###### Precondition
+
+- Destination exists
+
+###### Postcondition
+
+- Destination is paired with a geolocation
+
+###### Basic Flow
+
+1. System displays geolocation selection dialog
+2. User makes selection (UC.SelectGeolocation)
+3. User selects "Ok" to dismiss selection dialog
+4. Selected geolocation is associated with destination
+
+###### Exceptions
+
+3.1 User hits cancel<br>
+3.1.1 System closes geolocation selection dialog, no location is added to destination<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.SelectGeolocation
+
+###### Extends
+
+###### Related Artifacts
+
+- US01.07.01
+
+###### Notes
+
+
+
+
+
+### UC.AttachGeoLocationToExpenseItem
+
+###### Actors
+
+User
+
+###### Goal
+
+- Associate a geolocation with an Expense Item
+
+###### Trigger
+
+- Add location button selected in Expense Item Editor
+
+###### Precondition
+
+- Expense Exists
+
+###### Postcondition
+
+- Expense Item is paired with a geolocation
+
+###### Basic Flow
+
+1. System displays geolocation selection dialog
+2. User makes selection (UC.SelectGeolocation)
+3. User selects "Ok" to dismiss selection dialog
+4. Selected geolocation is associated with Expense Item
+
+###### Exceptions
+
+3.1 User hits cancel<br>
+3.1.1 System closes geolocation selection dialog, no location is added to destination<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.SelectGeolocation
+
+###### Extends
+
+###### Related Artifacts
+
+- US04.09.01
+
+###### Notes
+
+
+
+
+
+### UC.SetHomeLocation
+
+###### Actors
+
+User
+
+###### Goal
+
+- Set a home location for a user
+
+###### Trigger
+
+- Set home location button selected in Claims List Options Menu
+
+###### Precondition
+
+###### Postcondition
+
+- Home location is set for current user
+
+###### Basic Flow
+
+1. System displays geolocation selection dialog
+2. User makes selection (UC.SelectGeolocation)
+3. User selects "Ok" to dismiss selection dialog
+4. Selected geolocation is associated with user as "Home Location"
+
+###### Exceptions
+
+3.1 User hits cancel<br>
+3.1.1 System closes geolocation selection dialog, no location is added to destination<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+- UC.SelectGeolocation
+
+###### Extends
+
+###### Related Artifacts
+
+- US10.01.01
+
+###### Notes
+
+
+
+
+
+### UC.ColorCodeClaimsListByDistanceFromHomeLocation
+
+###### Actors
+
+User
+
+###### Goal
+
+- Color code items in the claims list based on their distance from the users set home location
+
+###### Trigger
+
+- User enters Claims List
+
+###### Precondition
+
+- Home location is set
+
+###### Postcondition
+
+- Claims list items are color coded
+
+###### Basic Flow
+
+1. System displays claims list color codes items based on set home location
+
+###### Exceptions
+
+1.1 No home location set<br>
+1.1.1 System displays claims color codes as gray with message "No home location set"<br>
+
+###### Qualities
+
+###### Constraints
+
+###### Includes
+
+###### Extends
+
+###### Related Artifacts
+
+- US02.03.01
+
+###### Notes
