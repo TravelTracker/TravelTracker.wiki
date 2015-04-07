@@ -943,7 +943,7 @@ User is logged in
 
 ###### Basic Flow
 
-1. System displays list of claim items from most recent to oldest, each displaying date expense occured, category, description, ammount spent, whether there is a picture reciept and completness indicator
+1. System displays list of claim items from most recent to oldest, each displaying date expense occurred, category, description, amount spent, unit of currency, whether there is a picture receipt, whether there is an attached geolocation, and completeness indicator.
 
 ###### Exceptions
 
