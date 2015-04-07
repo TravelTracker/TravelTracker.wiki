@@ -1,0 +1,1 @@
+We chose to find the power difference between commit [6a4fa36b](https://github.com/CMPUT301W15T07/TravelTracker/commit/6a4fa36bf15325cf4fab85aa81108b35c64ff2c2) and [373364ea](https://github.com/CMPUT301W15T07/TravelTracker/commit/373364ea2675cf56a5a1994beb990a46a5b34604) which we thought would bring significant results because of the increase in filesystem operations.
