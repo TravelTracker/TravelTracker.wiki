@@ -15,5 +15,5 @@
 [[Storyboard Sequence]]
 
 ## Submission Information
-[[Refactoring]]
+[[Refactoring]]    
 [[Reuse Statement]]
